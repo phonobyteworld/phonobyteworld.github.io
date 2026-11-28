@@ -2,6 +2,39 @@
  "channel": "https://www.youtube.com/@PhonoByteWorld",
  "videos": [
   {
+   "id": "3UdrCDhULQA",
+   "title": "Russian Gangsters Adopting Krishna Consciousness",
+   "url": "https://www.youtube.com/shorts/3UdrCDhULQA",
+   "published": "2026-11-28T18:30:19Z",
+   "date": "2026-11-28",
+   "thumb": "https://i.ytimg.com/vi/3UdrCDhULQA/hqdefault.jpg",
+   "place": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "rIEUGQm2bjI",
+   "title": "Wayanad E-Waste Free, Ukraine Food Aid & More | 28 Nov",
+   "url": "https://www.youtube.com/shorts/rIEUGQm2bjI",
+   "published": "2026-11-28T14:02:31Z",
+   "date": "2026-11-28",
+   "thumb": "https://i.ytimg.com/vi/rIEUGQm2bjI/hqdefault.jpg",
+   "place": "Wayanad, India",
+   "lat": 11.71513,
+   "lon": 76.12712
+  },
+  {
+   "id": "sM6obMR0iy0",
+   "title": "Tamil Nadu: Kerala Muslim Groups Arrive in Significant Numbers",
+   "url": "https://www.youtube.com/shorts/sM6obMR0iy0",
+   "published": "2026-11-28T13:34:34Z",
+   "date": "2026-11-28",
+   "thumb": "https://i.ytimg.com/vi/sM6obMR0iy0/hqdefault.jpg",
+   "place": "Tamil Nadu, India",
+   "lat": 11.33237,
+   "lon": 78.60986
+  },
+  {
    "id": "CqRdD96IaNA",
    "title": "States Gather At Muslim Dargahs After Supreme Court Order",
    "url": "https://www.youtube.com/shorts/CqRdD96IaNA",
@@ -1179,5 +1212,5 @@
    "lon": 79.08969
   }
  ],
- "updated": "2026-11-28T12:48:41+00:00"
+ "updated": "2026-11-28T22:26:12+00:00"
 }
