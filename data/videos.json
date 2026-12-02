@@ -2,6 +2,17 @@
  "channel": "https://www.youtube.com/@PhonoByteWorld",
  "videos": [
   {
+   "id": "p8b4REy7cKI",
+   "title": "Pune Police Operation, Haryana Investment & More | 1 Dec",
+   "url": "https://www.youtube.com/shorts/p8b4REy7cKI",
+   "published": "2026-12-01T13:41:53Z",
+   "date": "2026-12-01",
+   "thumb": "https://i.ytimg.com/vi/p8b4REy7cKI/hqdefault.jpg",
+   "place": "Pune, India",
+   "lat": 18.52137,
+   "lon": 73.85451
+  },
+  {
    "id": "bU_lMaX-pZk",
    "title": "Punjab Raids, Chennai Patrols & Bihar Museum Ranking & More | 30 Nov",
    "url": "https://www.youtube.com/shorts/bU_lMaX-pZk",
@@ -1223,5 +1234,5 @@
    "lon": 79.08969
   }
  ],
- "updated": "2026-12-01T06:34:59+00:00"
+ "updated": "2026-12-02T13:41:17+00:00"
 }
