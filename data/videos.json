@@ -2,6 +2,28 @@
  "channel": "https://www.youtube.com/@PhonoByteWorld",
  "videos": [
   {
+   "id": "5ZqGbbiCdnU",
+   "title": "Shimla: Idol of Goddess Kali Discovered in Rock Formation",
+   "url": "https://www.youtube.com/shorts/5ZqGbbiCdnU",
+   "published": "2026-12-03T01:46:14Z",
+   "date": "2026-12-02",
+   "thumb": "https://i.ytimg.com/vi/5ZqGbbiCdnU/hqdefault.jpg",
+   "place": "Shimla district, Himachal Pradesh",
+   "lat": 31.23877,
+   "lon": 77.71857
+  },
+  {
+   "id": "Sd3hAeEvWTw",
+   "title": "Temple Devotees, Athlete Support & Police Updates & more | 2 Dec",
+   "url": "https://www.youtube.com/shorts/Sd3hAeEvWTw",
+   "published": "2026-12-02T14:48:05Z",
+   "date": "2026-12-02",
+   "thumb": "https://i.ytimg.com/vi/Sd3hAeEvWTw/hqdefault.jpg",
+   "place": "Rudraprayag district, India",
+   "lat": 30.49158,
+   "lon": 79.03661
+  },
+  {
    "id": "p8b4REy7cKI",
    "title": "Pune Police Operation, Haryana Investment & More | 1 Dec",
    "url": "https://www.youtube.com/shorts/p8b4REy7cKI",
@@ -1234,5 +1256,5 @@
    "lon": 79.08969
   }
  ],
- "updated": "2026-12-02T13:41:17+00:00"
+ "updated": "2026-12-03T17:57:36+00:00"
 }
