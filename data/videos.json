@@ -2,6 +2,17 @@
  "channel": "https://www.youtube.com/@PhonoByteWorld",
  "videos": [
   {
+   "id": "_7HtZCzmsFE",
+   "title": "Vehicle Stickers Ripped Apart In Event",
+   "url": "https://www.youtube.com/shorts/_7HtZCzmsFE",
+   "published": "2026-12-04T08:37:39Z",
+   "date": "2026-12-04",
+   "thumb": "https://i.ytimg.com/vi/_7HtZCzmsFE/hqdefault.jpg",
+   "place": "Surat, India",
+   "lat": 21.20949,
+   "lon": 72.83171
+  },
+  {
    "id": "5ZqGbbiCdnU",
    "title": "Shimla: Idol of Goddess Kali Discovered in Rock Formation",
    "url": "https://www.youtube.com/shorts/5ZqGbbiCdnU",
@@ -1256,5 +1267,5 @@
    "lon": 79.08969
   }
  ],
- "updated": "2026-12-03T17:57:36+00:00"
+ "updated": "2026-12-04T13:52:02+00:00"
 }
