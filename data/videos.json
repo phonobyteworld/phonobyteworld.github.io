@@ -2,6 +2,28 @@
  "channel": "https://www.youtube.com/@PhonoByteWorld",
  "videos": [
   {
+   "id": "iDzObAAzCbA",
+   "title": "Hurricane Forecast, Mumbai Capsules & Trafficking Bust & More | 4 Dec",
+   "url": "https://www.youtube.com/shorts/iDzObAAzCbA",
+   "published": "2026-12-04T16:48:55Z",
+   "date": "2026-12-04",
+   "thumb": "https://i.ytimg.com/vi/iDzObAAzCbA/hqdefault.jpg",
+   "place": "Atlantic",
+   "lat": 39.51433,
+   "lon": -74.66329
+  },
+  {
+   "id": "sGB8AMNWRTU",
+   "title": "JSW Motors Launches EV In India After Davos MoU",
+   "url": "https://www.youtube.com/shorts/sGB8AMNWRTU",
+   "published": "2026-12-04T16:48:18Z",
+   "date": "2026-12-04",
+   "thumb": "https://i.ytimg.com/vi/sGB8AMNWRTU/hqdefault.jpg",
+   "place": "Mumbai, Maharashtra",
+   "lat": 19.055,
+   "lon": 72.8692
+  },
+  {
    "id": "_7HtZCzmsFE",
    "title": "Vehicle Stickers Ripped Apart In Event",
    "url": "https://www.youtube.com/shorts/_7HtZCzmsFE",
@@ -1267,5 +1289,5 @@
    "lon": 79.08969
   }
  ],
- "updated": "2026-12-04T13:52:02+00:00"
+ "updated": "2026-12-04T23:03:42+00:00"
 }
